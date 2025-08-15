@@ -1,6 +1,9 @@
 Simon Game
 This is a clone of the classic memory game Simon, developed as a front-end project to demonstrate fundamental skills in HTML, CSS, and JavaScript. The game challenges the player to memorize and repeat a sequence of colors that increases in difficulty with each round.
 
+🕹️ Live Demo
+https://rafael-dumar.github.io/Simons-game/
+
 ✨ Features
 Interactive Interface: Clean UI with separate start and game screens for a better user experience.
 
